@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local configuration and secrets
+.env
+.streamlit/secrets.toml
+
+# Runtime data
+dc_motor_log.csv
+dc_motor_load.json
+dc_motor_load.tmp
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+.agents/
